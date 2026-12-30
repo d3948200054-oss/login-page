@@ -1,0 +1,7 @@
+next-env.d.ts linguist-detectable=false
+*.d.ts linguist-detectable=false
+bun.lock linguist-detectable=false
+package-lock.json linguist-detectable=false
+tsconfig.json linguist-detectable=false
+*.mjs linguist-language=JavaScript
+AGENTS.md linguist-detectable=false
